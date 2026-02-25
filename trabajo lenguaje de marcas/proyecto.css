@@ -1,0 +1,94 @@
+/*INDEX*/
+
+.barra
+{
+    background-color:rgb(255, 199, 122);
+    width: 98%;
+    height: auto;
+    display: flex;
+    padding: 1%;
+    border-start-end-radius: 0.30em;
+    border-top-left-radius: 0.30em;
+}
+.na
+{
+    display: flex;
+    text-align: end;
+}
+.menu 
+{
+    list-style: none;
+    display: flex;
+    color: white;
+}
+.menu li 
+{
+    position: relative;
+}
+.menu a 
+{
+    text-decoration: none;
+    color: white;
+    padding: 2% 10px;
+    display: block;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.menu li:hover 
+{
+    background-color: rgb(236, 178, 98);
+    border-radius: 0.35em;
+}
+.baja:hover .submenu 
+{
+    display: flex;
+    flex-direction: column;
+    border-radius: 0.35em;
+    position: relative;
+    top: 2%;
+    left: 0px;
+}
+.submenu 
+{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgb(236, 178, 98);
+    list-style: none;
+    padding: 0;
+    min-width: 150px;
+}
+
+/*vista*/
+
+.foto
+{
+    background-image: url("foto1.jpg");
+    width: 100%;
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(50%);
+}
+.sp
+{
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: -350px;
+}
+.s
+{
+    font-size: 50px;
+    font-weight: bold;
+    color: aliceblue;
+    font-family: "Brush Script MT", cursive;
+}
+body
+{
+   background-color: rgb(255, 216, 162);
+}

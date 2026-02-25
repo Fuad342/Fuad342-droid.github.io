@@ -1,0 +1,174 @@
+/* GENERAL */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(244, 241, 239);
+    font-family: "Brush Script MT", cursive;
+}
+.barra
+{
+    background-color:rgb(255, 199, 122);
+    width: 100%;
+    height: auto;
+    display: flex;
+    padding: 1%;
+    border-start-end-radius: 0.30em;
+    border-top-left-radius: 0.30em;
+    box-sizing: border-box;
+}
+.brap
+{
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+}
+.barra1
+{
+    background-color:rgb(255, 199, 122);
+    width: 50%;
+    height: auto;
+    display: flex;
+    padding: 1%;
+    justify-content: end;
+    align-items: end;
+    border-start-end-radius: 0.30em;
+    border-top-left-radius: 0.30em;
+}
+.na
+{
+    display: flex;
+    justify-content: end;
+    text-align: end;
+    justify-items: end;
+}
+.menu
+{
+    list-style: none;
+    display: flex;
+    color: white;
+}
+.menu li
+{
+    position: relative;
+}
+.menu a
+{
+    text-decoration: none;
+    color: white;
+    padding: 2% 10px;
+    display: block;
+    font-weight: bold;
+}
+.menu li:hover
+{
+    background-color: rgb(236, 178, 98);
+    border-radius: 0.35em;
+}
+.baja:hover .submenu
+{
+    display: flex;
+    flex-direction: column;
+    border-radius: 0.35em;
+    position: relative;
+    top: 2%;
+    left: 0px;
+}
+.submenu
+{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgb(236, 178, 98);
+    list-style: none;
+    padding: 0;
+    min-width: 150px;
+}
+/* TITULO */
+.cen {
+    text-align: center;
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+/* SPA */
+.mid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ra {
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    background-color: rgb(212, 147, 50);
+    border-radius: 0.5em;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.unos {
+    width: 800px;
+    height: 600px;
+    overflow: hidden;
+    margin-bottom: 50px;
+    border-radius: 20px;
+}
+
+.doss {
+    display: flex;
+    width: calc(800px * 4);
+    animation: banner 20s linear infinite;
+}
+
+.tress {
+    width: 800px;
+    height: 600px;
+    object-fit: cover;
+}
+
+@keyframes banner {
+    from { transform: translateX(0); }
+    to { transform: translateX(-2400px); }
+}
+
+.foto
+{
+    background-image: url("fondospa.jpg");
+    width: 100%;
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(50%);
+}
+.sp
+{
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: -350px;
+}
+.s
+{
+    font-size: 50px;
+    font-weight: bold;
+    color: aliceblue;
+    
+}
+/* FOOTER */
+.ult {
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    color: white;
+    padding: 40px 0;
+}
+
+.final {
+    display: flex;
+    flex-direction: column;
+}
